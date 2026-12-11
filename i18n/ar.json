@@ -1,0 +1,13 @@
+{
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):": "--install --add-users --sample-data` من مجلد مواقع (dev وtest وsandboxes وdemos):",
+  ".ddev.site, its mail caught by the project's mail catcher (https://": ".ddev.site، ويلتقط بريده ملتقط البريد الخاص بالمشروع (https://",
+  "\"` and `--rake \"": "\"` و`--rake \"",
+  "\"` run the forum's own Rails and rake in its container,": "\"` يشغّلان Rails وrake الخاصين بالمنتدى في حاويته،",
+  "` says what the forum is; `--rails \"": "` يبيّن ماهية المنتدى؛ و`--rails \"",
+  "` sets up webship-js with the Discourse step pack; `--run` runs the suite.": "` يُعدّ webship-js مع حزمة خطوات Discourse؛ و`--run` يشغّل مجموعة الاختبارات.",
+  "`bash cmd-discourse-project.sh": "`bash cmd-discourse-project.sh",
+  "`bash cmd-tools-discourse-rails.sh": "`bash cmd-tools-discourse-rails.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "run as a service of a generic DDEV project, at https://": "يعمل خدمةً ضمن مشروع DDEV عام، على https://",
+  "Discourse": "Discourse"
+}
