@@ -1,0 +1,12 @@
+[
+  "--install --add-users --sample-data` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, its mail caught by the project's mail catcher (https://",
+  "\"` and `--rake \"",
+  "\"` run the forum's own Rails and rake in its container,",
+  "` says what the forum is; `--rails \"",
+  "` sets up webship-js with the Discourse step pack; `--run` runs the suite.",
+  "`bash cmd-discourse-project.sh",
+  "`bash cmd-tools-discourse-rails.sh",
+  "`bash cmd-tools-testing.sh",
+  "run as a service of a generic DDEV project, at https://"
+]
