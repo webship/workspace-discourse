@@ -1,5 +1,9 @@
 # @webship.co/workspace-discourse
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-discourse) · [GitHub](https://github.com/webship/workspace-discourse) · [Issues](https://github.com/webship/workspace-discourse/issues) · [Releases](https://github.com/webship/workspace-discourse/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/discourse) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Discourse for the [Webship Workspace](https://github.com/webship/workspace) dashboard: a builder that
 makes a real Discourse forum in containers (installed the official way, with the launcher of
 `discourse_docker`, and run as a service of the project, with its sample data on request), a tool for
@@ -17,7 +21,7 @@ It is made from the reference platform plugin, `@webship.co/workspace-wordpress`
 the way the Odoo plugin runs its server: a generic project, and the platform's own image as a service
 of it.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
@@ -26,6 +30,8 @@ bash core/scripts/plugins.sh --activate discourse --with-needs                  
 bash core/scripts/plugins.sh --install discourse                                       # commands, functions, args, AI items
 bash core/scripts/plugins.sh --configure discourse                                     # nothing to configure: it has no settings file
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require discourse --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page. `--install` is
 idempotent. `--uninstall` removes what it placed; an AI item you edited stays.
@@ -102,6 +108,19 @@ shape of the reference and changes only this:
 
 No public domain, no certificate of the forum's own, no hosted service and no account anywhere: the
 forum answers at `https://<name>.ddev.site` through the container tool's router.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Discourse (the build makes them with its own tools).
+
+| User | Role in Discourse | What they can do |
+| --- | --- | --- |
+| `administrator` | admin | Everything |
+| `moderator` | moderator | Moderates posts and users |
+| `member` | trust level 2 (member) | Replies, likes, messages |
+| `newuser` | trust level 0 (new user) | Limited new account |
+
+Roles as Discourse documents them: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
 
 ## The commands
 
